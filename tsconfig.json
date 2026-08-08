@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    /* File Layout */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Environment & JS Output Settings */
+    "target": "es6",              
+    "module": "ESNext",            
+    "moduleResolution": "bundler",
+    "lib": ["DOM", "DOM.Iterable", "ESNext"], 
+
+    /* Debugging & Outputs */
+    "sourceMap": true,              
+    "declaration": true,
+    "declarationMap": true,
+
+    /* Strict Typechecking & Recommended Options */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*"]
+}
